@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clous | Programadores cubanos</title>
+    <style>
+        :root {
+            --bg-deep: #0b1220;
+            --bg-dark: #0f172a;
+            --card: #0f1b34;
+            --card-soft: #14203a;
+            --text: #e6eefc;
+            --muted: #9db2ce;
+            --accent: #38bdf8;
+            --accent-2: #7c3aed;
+            --shadow: 0 18px 50px rgba(0, 0, 0, 0.35);
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+            background: radial-gradient(circle at 15% 20%, rgba(124, 58, 237, 0.14), transparent 25%),
+                        radial-gradient(circle at 80% 0%, rgba(56, 189, 248, 0.16), transparent 28%),
+                        linear-gradient(140deg, var(--bg-deep), var(--bg-dark));
+            color: var(--text);
+            min-height: 100vh;
+        }
+
+        a { color: inherit; text-decoration: none; }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            background: rgba(11, 18, 32, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .nav { max-width: 1080px; margin: 0 auto; padding: 16px 22px; display: flex; align-items: center; justify-content: space-between; }
+        .brand { font-weight: 800; letter-spacing: 0.4px; display: flex; align-items: center; gap: 10px; }
+        .brand span { padding: 6px 10px; background: rgba(124, 58, 237, 0.15); border: 1px solid rgba(124, 58, 237, 0.3); border-radius: 10px; color: var(--text); }
+
+        nav a { margin-left: 18px; font-weight: 600; color: var(--muted); border-bottom: 2px solid transparent; padding-bottom: 4px; transition: all 0.2s ease; }
+        nav a:hover { color: var(--text); border-color: var(--accent); }
+
+        main { max-width: 1080px; margin: 0 auto; padding: 38px 22px 70px; }
+
+        .pill { display: inline-flex; align-items: center; gap: 10px; padding: 10px 16px; border-radius: 999px; background: rgba(56, 189, 248, 0.12); color: var(--text); border: 1px solid rgba(56, 189, 248, 0.3); font-weight: 600; margin-bottom: 18px; }
+
+        .hero { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 26px; align-items: center; margin-bottom: 36px; }
+
+        h1 { font-size: 2.1rem; line-height: 1.2; margin-bottom: 12px; }
+        .lead { color: var(--muted); font-size: 1.05rem; margin-bottom: 16px; }
+
+        .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 10px; }
+
+        .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 16px; border-radius: 12px; font-weight: 700; border: 1px solid rgba(255, 255, 255, 0.12); transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease; }
+        .btn.primary { background: linear-gradient(120deg, var(--accent), var(--accent-2)); color: #0b1220; border: none; box-shadow: var(--shadow); }
+        .btn.secondary { background: rgba(255,255,255,0.05); color: var(--text); }
+        .btn:hover { transform: translateY(-1px); box-shadow: 0 12px 30px rgba(0,0,0,0.35); }
+
+        .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; margin-top: 22px; }
+        .card { background: linear-gradient(160deg, var(--card), var(--card-soft)); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 16px; padding: 18px 18px 20px; box-shadow: var(--shadow); }
+        .card h3 { margin-bottom: 6px; font-size: 1.05rem; }
+        .card p { color: var(--muted); margin-bottom: 8px; }
+        .tag { display: inline-block; margin: 4px 6px 0 0; padding: 6px 10px; border-radius: 10px; background: rgba(255,255,255,0.06); color: var(--text); font-size: 0.9rem; border: 1px solid rgba(255,255,255,0.08); }
+
+        .section { margin: 46px 0 30px; }
+
+        footer { margin-top: 50px; color: var(--muted); font-size: 0.95rem; text-align: center; padding: 18px 0 10px; }
+
+        @media (max-width: 620px) {
+            h1 { font-size: 1.9rem; }
+            nav a { margin-left: 12px; }
+            .btn { width: 100%; justify-content: center; }
+            .actions { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="nav">
+        <div class="brand"><span>Clous</span> Directorio de talento</div>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="donaciones.html">Donaciones</a>
+            <a href="programadores.html">Programadores</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <div class="pill">Jovenes programadores cubanos listos para ser contratados</div>
+    <section class="hero">
+        <div>
+            <h1>Talento local para tus proyectos de software, datos o producto.</h1>
+            <p class="lead">Conecta con perfiles validados, motivados y con experiencia en iniciativas educativas y de impacto. Puedes contratarlos por proyecto, tiempo parcial o pasantias.</p>
+            <div class="actions">
+                <a class="btn primary" href="#perfiles">Ver perfiles</a>
+                <a class="btn secondary" href="mailto:talento@clous.org?subject=Quiero%20contratar%20a%20un%20programador">Solicitar recomendacion</a>
+            </div>
+        </div>
+        <div class="card">
+            <h3>Que hace Clous por ellos</h3>
+            <p>Capacitacion, mentorias y visibilidad frente a organizaciones que buscan soluciones reales. Cada perfil incluye habilidades, tecnologias y disponibilidad.</p>
+        </div>
+    </section>
+
+    <section id="perfiles" class="section">
+        <h2 style="margin-bottom: 12px;">Perfiles destacados</h2>
+        <div class="card-grid">
+            <div class="card">
+                <h3>Ana Suarez</h3>
+                <p>Desarrolladora frontend con foco en experiencias responsivas y accesibles. Participa en proyectos educativos digitales.</p>
+                <div><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">UI/UX</span><span class="tag">CSS</span></div>
+                <p style="margin-top: 8px;">Disponibilidad: medio tiempo remoto.</p>
+            </div>
+            <div class="card">
+                <h3>Daniel Cabrera</h3>
+                <p>Backend y datos. Disena APIs escalables, modela bases de datos y automatiza pipelines.</p>
+                <div><span class="tag">Node.js</span><span class="tag">PostgreSQL</span><span class="tag">Python</span><span class="tag">ETL</span></div>
+                <p style="margin-top: 8px;">Disponibilidad: proyectos por sprint.</p>
+            </div>
+            <div class="card">
+                <h3>Lucia Ramos</h3>
+                <p>Productora de soluciones moviles y web enfocadas en impacto social. Lidera equipos pequenos y coordina entregables.</p>
+                <div><span class="tag">Flutter</span><span class="tag">Firebase</span><span class="tag">Product</span><span class="tag">QA</span></div>
+                <p style="margin-top: 8px;">Disponibilidad: tiempo completo.</p>
+            </div>
+            <div class="card">
+                <h3>Carlos Perez</h3>
+                <p>Ingeniero de IA temprana carrera. Trabaja con modelos de lenguaje, analisis de texto y despliegue de servicios.</p>
+                <div><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">NLP</span><span class="tag">Docker</span></div>
+                <p style="margin-top: 8px;">Disponibilidad: pasantias y freelancing.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="card-grid">
+            <div class="card">
+                <h3>Como funciona la contratacion</h3>
+                <p>Define el alcance del proyecto, elegimos perfiles compatibles y organizamos una llamada de entendimiento.</p>
+            </div>
+            <div class="card">
+                <h3>Acompanamiento</h3>
+                <p>Durante el proyecto damos seguimiento a entregables, calidad y comunicacion para asegurar resultados.</p>
+            </div>
+            <div class="card">
+                <h3>Escalas flexibles</h3>
+                <p>Contrata por horas, por sprint o por proyecto cerrado segun tu necesidad y presupuesto.</p>
+            </div>
+        </div>
+        <div class="actions" style="margin-top: 18px;">
+            <a class="btn primary" href="mailto:talento@clous.org?subject=Quiero%20contratar">Agenda una llamada</a>
+            <a class="btn secondary" href="donaciones.html">Apoya con donaciones</a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    Clous - Directorio de programadores cubanos
+</footer>
+</body>
+</html>
